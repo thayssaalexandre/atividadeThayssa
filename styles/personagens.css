@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&display=swap');
+
+/* font-family: "Cormorant Garamond", serif; */
+/* font-family: "Averia Gruesa Libre", system-ui; */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+section{
+    background-color: #5fb5e7;
+    padding: 5px;
+    border-radius: 10px;
+    margin: 15px;
+    border: 5px solid #006098;
+}
+
+body{
+    background-color: #FFFBED;
+    color: #FFFBED;
+    font-family: "Cormorant Garamond", serif;;
+    font-weight: 400;
+}
+
+.cabecalho{
+    background-color: #5fb5e7;
+    text-align: center;
+    padding: 20px 0 0px;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #5fb5e7;
+    padding: 3px 0 3px ;
+}
+
+.cabecalho-menu-img{
+    width: 180px;
+}
+
+.menu{
+    margin: auto;
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: #FFFBED; 
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: #FFFBED;
+    color:  #006098;
+    transition:350ms ease;
+    border-radius: 80px;
+}
+
+.nomes{
+    margin: 15px;
+    font-weight: bold;
+    color: #FFFBED;
+}
+
+p{
+    font-family: "Averia Gruesa Libre", system-ui;;
+    text-align: center;
+    font-size: 15px;
+    color: #FFFBED;
+}
+
+.p-personagens{
+    width: 800px;
+    margin: 0 25px;
+    font-family: "Averia Gruesa Libre", system-ui;
+    font-size: 15px;
+    color: #FFFBED;
+}
+div{
+    display: flex;
+    align-items: center;
+}
+
+.imagem-personagens{
+    margin-left: 250px;
+    margin-bottom: 10px;
+    width: 180px;
+    border: 5px solid #006098;
+    border-radius: 5px;
+}
+
+.rodape{
+    background-color:#5fb5e7;
+    text-align: center;
+    color: #FFFBED;
+    padding: 45px;
+}
+.rodape-img{
+    width: 100px;
+    margin: auto;
+}
+
+.link{
+    cursor: pointer;
+    text-decoration: none;
+    color: #006098;
+}
+
+.link:hover{
+    text-decoration: underline;
+}

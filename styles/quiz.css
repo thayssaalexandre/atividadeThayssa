@@ -1,0 +1,63 @@
+@import url("./style.css");
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&display=swap');
+
+section{
+    background-color: #FFFBED;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    border: 1px solid #ddd;
+}
+
+.titulo{
+    font-family: "Cormorant Garamond", serif;;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.subtitulo{
+    color: #c3a584;
+}
+
+label{
+    font-family: "Averia Gruesa Libre", system-ui;;
+    color: #c3a584;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: #5fb5e7;
+}
+
+input[type="text"]{
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #5fb5e7;
+    border-radius: 15px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color:  #5fb5e7;
+}
+
+.titulo-rodape{
+    font-family: "Cormorant Garamond", serif;;
+}
+
+details{
+    color: rgb(4, 9, 52);
+    padding: 15px;
+    border-radius: 5px;
+}
+summary{
+    color:#FFFBED;
+    cursor: pointer;
+}
+ol{
+    margin-top: 5px;
+}
+li{
+    padding: 8px;
+}
